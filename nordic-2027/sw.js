@@ -1,5 +1,5 @@
 // 离线缓存：页面本身网络优先、断网用缓存；图片缓存优先；Google 地图不缓存
-const VERSION = '7b94e43bcb';
+const VERSION = '248f49532b';
 const PAGE = 'trip-page-' + VERSION;
 const IMG = 'trip-img-v1';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
